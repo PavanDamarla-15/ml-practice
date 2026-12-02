@@ -36,6 +36,7 @@ I'm a Computer Science Engineering student working toward becoming an **AI Engin
 | 19 | `19_Feature_Scaling_and_Transformation.ipynb` | StandardScaler, MinMaxScaler, RobustScaler, outlier impact, Log Transformation and feature scaling comparison |
 | 20 | `20_Feature_Selection.ipynb` | Variance Threshold, correlation analysis, multicollinearity, RFE, Lasso regularization and Random Forest feature importance |
 | 21 | `21_Cross_Validation.ipynb` | Train-test split, K-Fold Cross-Validation, Stratified K-Fold and model evaluation using cross_val_score |
+| 22 | `22_Hyperparameter_Tuning.ipynb` | Hyperparameter tuning using GridSearchCV and RandomizedSearchCV, parameter grids, cross-validation and model comparison |
 
 ## 🛠️ Tools and Technologies
 
